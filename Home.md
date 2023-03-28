@@ -1,1 +1,1 @@
-Welcome to the nest wiki!
+Welcome to the Nest documentation!
