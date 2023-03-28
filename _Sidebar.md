@@ -16,4 +16,4 @@
     - [String utilities library](https://github.com/TheSilvered/nest/wiki/String-utilities-library-(0.12.0))
     - [System library](https://github.com/TheSilvered/nest/wiki/System-library-(0.12.0))
     - [Time and date library](https://github.com/TheSilvered/nest/wiki/Time-and-date-library-(0.12.0))
-  - [UTF-8 library](https://github.com/TheSilvered/nest/wiki/UTF-8-library-(0.12.0))
+    - [UTF-8 library](https://github.com/TheSilvered/nest/wiki/UTF-8-library-(0.12.0))
