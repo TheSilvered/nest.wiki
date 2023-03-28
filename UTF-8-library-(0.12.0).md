@@ -1,4 +1,4 @@
-# UTF-8 Library (`stdutf8.nest` - `utf8`)
+# UTF-8 library (`stdutf8.nest` - `utf8`)
 
 ## Functions
 
